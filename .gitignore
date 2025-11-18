@@ -1,0 +1,37 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+obj/
+*.booproj
+*.user
+*.suo
+*.userprefs
+*.pidb
+*.unityproj
+*.dll
+*.exe
+*.apk
+*.bat
+*.log
+*.vs
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vscode/
+.vs/
+
+# Yarn / node (if present)
+node_modules/
+
+# Crash reports
+crash-reports/
+
+# Asset meta generated
+/Assets/AssetStoreTools/
+
+# Git LFS pointer files will be tracked separately via .gitattributes
